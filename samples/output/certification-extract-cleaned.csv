@@ -1,0 +1,289 @@
+IdentityName,AccountName,Application,Entitlement,IdentityStatus,ManagerId,ReviewerId,AccountType,LastLogin,CorrelationStatus,PreflightFlag
+Carys Morgan,carys.morgan,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-01-01,Correlated,OK
+Carys Morgan,carys.morgan,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-06-08,Correlated,OK
+Carys Morgan,carys.morgan,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-11-15,Correlated,OK
+Rhys Thomas,rhys.thomas,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-05-22,Correlated,OK
+Rhys Thomas,rhys.thomas,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-10-02,Correlated,OK
+Rhys Thomas,rhys.thomas,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-04-09,Correlated,OK
+Ffion Vaughan,ffion.vaughan,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-09-16,Correlated,OK
+Ffion Vaughan,ffion.vaughan,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-03-23,Correlated,OK
+Ffion Vaughan,ffion.vaughan,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-08-03,Correlated,OK
+Owain James,owain.james,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-02-10,Correlated,OK
+Owain James,owain.james,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-07-17,Correlated,OK
+Owain James,owain.james,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-01-24,Correlated,OK
+Seren Havard,seren.havard,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-06-04,Correlated,OK
+Seren Havard,seren.havard,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-11-11,Correlated,OK
+Seren Havard,seren.havard,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-05-18,Correlated,OK
+Gethin Lewis,gethin.lewis,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-10-25,Correlated,OK
+Gethin Lewis,gethin.lewis,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-04-05,Correlated,OK
+Gethin Lewis,gethin.lewis,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-09-12,Correlated,OK
+Elin Watkins,elin.watkins,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-03-19,Correlated,OK
+Elin Watkins,elin.watkins,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-08-26,Correlated,OK
+Elin Watkins,elin.watkins,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-02-06,Correlated,OK
+Iwan Griffiths,iwan.griffiths,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-07-13,Correlated,OK
+Iwan Griffiths,iwan.griffiths,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-01-20,Correlated,OK
+Iwan Griffiths,iwan.griffiths,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-06-27,Correlated,OK
+Nia Phillips,nia.phillips,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-11-07,Correlated,OK
+Nia Phillips,nia.phillips,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-05-14,Correlated,OK
+Nia Phillips,nia.phillips,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-10-21,Correlated,OK
+Dylan Davies,dylan.davies,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-04-01,Correlated,OK
+Dylan Davies,dylan.davies,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-09-08,Correlated,OK
+Dylan Davies,dylan.davies,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-03-15,Correlated,OK
+Megan Bevan,megan.bevan,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-08-22,Correlated,OK
+Megan Bevan,megan.bevan,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-02-02,Correlated,OK
+Megan Bevan,megan.bevan,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-07-09,Correlated,OK
+Tomos Bowen,tomos.bowen,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-01-16,Correlated,OK
+Tomos Bowen,tomos.bowen,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-06-23,Correlated,OK
+Tomos Bowen,tomos.bowen,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-11-03,Correlated,OK
+Bethan Owen,bethan.owen,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-05-10,Correlated,OK
+Bethan Owen,bethan.owen,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-10-17,Correlated,OK
+Bethan Owen,bethan.owen,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-04-24,Correlated,OK
+Huw Evans,huw.evans,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-09-04,Correlated,OK
+Huw Evans,huw.evans,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-03-11,Correlated,OK
+Huw Evans,huw.evans,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-08-18,Correlated,OK
+Lowri Jones,lowri.jones,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-02-25,Correlated,OK
+Lowri Jones,lowri.jones,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-07-05,Correlated,OK
+Lowri Jones,lowri.jones,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-01-12,Correlated,OK
+Gareth Llewellyn,gareth.llewellyn,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-06-19,Correlated,OK
+Gareth Llewellyn,gareth.llewellyn,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-11-26,Correlated,OK
+Gareth Llewellyn,gareth.llewellyn,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-05-06,Correlated,OK
+Angharad Powell,angharad.powell,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-10-13,Correlated,OK
+Angharad Powell,angharad.powell,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-04-20,Correlated,OK
+Angharad Powell,angharad.powell,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-09-27,Correlated,OK
+Rhian Pritchard,rhian.pritchard,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-03-07,Correlated,OK
+Rhian Pritchard,rhian.pritchard,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-08-14,Correlated,OK
+Rhian Pritchard,rhian.pritchard,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-02-21,Correlated,OK
+Steffan Hughes,steffan.hughes,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-07-01,Correlated,OK
+Steffan Hughes,steffan.hughes,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-01-08,Correlated,OK
+Steffan Hughes,steffan.hughes,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-06-15,Correlated,OK
+Eleri Howells,eleri.howells,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-11-22,Correlated,OK
+Eleri Howells,eleri.howells,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-05-02,Correlated,OK
+Eleri Howells,eleri.howells,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-10-09,Correlated,OK
+Aled Edwards,aled.edwards,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-04-16,Correlated,OK
+Aled Edwards,aled.edwards,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-09-23,Correlated,OK
+Aled Edwards,aled.edwards,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-03-03,Correlated,OK
+Cerys Hopkins,cerys.hopkins,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-08-10,Correlated,OK
+Cerys Hopkins,cerys.hopkins,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-02-17,Correlated,OK
+Cerys Hopkins,cerys.hopkins,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-07-24,Correlated,OK
+Sioned Rees,sioned.rees,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-01-04,Correlated,OK
+Sioned Rees,sioned.rees,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-06-11,Correlated,OK
+Sioned Rees,sioned.rees,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-11-18,Correlated,OK
+Ieuan Prosser,ieuan.prosser,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-05-25,Correlated,OK
+Ieuan Prosser,ieuan.prosser,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-10-05,Correlated,OK
+Ieuan Prosser,ieuan.prosser,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-04-12,Correlated,OK
+Catrin Parry,catrin.parry,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-09-19,Correlated,OK
+Catrin Parry,catrin.parry,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-03-26,Correlated,OK
+Catrin Parry,catrin.parry,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-08-06,Correlated,OK
+Geraint Jenkins,geraint.jenkins,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-02-13,Correlated,OK
+Geraint Jenkins,geraint.jenkins,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-07-20,Correlated,OK
+Geraint Jenkins,geraint.jenkins,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-01-27,Correlated,OK
+Mared Price,mared.price,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-06-07,Correlated,OK
+Mared Price,mared.price,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-11-14,Correlated,OK
+Mared Price,mared.price,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-05-21,Correlated,OK
+Emrys Williams,emrys.williams,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-10-01,Correlated,OK
+Emrys Williams,emrys.williams,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-04-08,Correlated,OK
+Emrys Williams,emrys.williams,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-09-15,Correlated,OK
+Heledd Meredith,heledd.meredith,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-03-22,Correlated,OK
+Heledd Meredith,heledd.meredith,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-08-02,Correlated,OK
+Heledd Meredith,heledd.meredith,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-02-09,Correlated,OK
+Llinos Lloyd,llinos.lloyd,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-07-16,Correlated,OK
+Llinos Lloyd,llinos.lloyd,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-01-23,Correlated,OK
+Llinos Lloyd,llinos.lloyd,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-06-03,Correlated,OK
+Dewi Evans,dewi.evans,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-11-10,Correlated,OK
+Dewi Evans,dewi.evans,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-05-17,Correlated,OK
+Dewi Evans,dewi.evans,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-10-24,Correlated,OK
+Anwen Jones,anwen.jones,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-04-04,Correlated,OK
+Anwen Jones,anwen.jones,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-09-11,Correlated,OK
+Anwen Jones,anwen.jones,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-03-18,Correlated,OK
+Macsen Llewellyn,macsen.llewellyn,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-08-25,Correlated,OK
+Macsen Llewellyn,macsen.llewellyn,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-02-05,Correlated,OK
+Macsen Llewellyn,macsen.llewellyn,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-07-12,Correlated,OK
+Tegwen Powell,tegwen.powell,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-01-19,Correlated,OK
+Tegwen Powell,tegwen.powell,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-06-26,Correlated,OK
+Tegwen Powell,tegwen.powell,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-11-06,Correlated,OK
+Bryn Pritchard,bryn.pritchard,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-05-13,Correlated,OK
+Bryn Pritchard,bryn.pritchard,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-10-20,Correlated,OK
+Bryn Pritchard,bryn.pritchard,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-04-27,Correlated,OK
+Efa Hughes,efa.hughes,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-09-07,Correlated,OK
+Efa Hughes,efa.hughes,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-03-14,Correlated,OK
+Efa Hughes,efa.hughes,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-08-21,Correlated,OK
+Cai Howells,cai.howells,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-02-01,Correlated,OK
+Cai Howells,cai.howells,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-07-08,Correlated,OK
+Cai Howells,cai.howells,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-01-15,Correlated,OK
+Nerys Edwards,nerys.edwards,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-06-22,Correlated,OK
+Nerys Edwards,nerys.edwards,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-11-02,Correlated,OK
+Nerys Edwards,nerys.edwards,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-05-09,Correlated,OK
+Osian Hopkins,osian.hopkins,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-10-16,Correlated,OK
+Osian Hopkins,osian.hopkins,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-04-23,Correlated,OK
+Osian Hopkins,osian.hopkins,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-09-03,Correlated,OK
+Mari Rees,mari.rees,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-03-10,Correlated,OK
+Mari Rees,mari.rees,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-08-17,Correlated,OK
+Mari Rees,mari.rees,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-02-24,Correlated,OK
+Ifan Prosser,ifan.prosser,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-07-04,Correlated,RCP-06
+Ifan Prosser,ifan.prosser,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-01-11,Correlated,RCP-06
+Ifan Prosser,ifan.prosser,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-06-18,Correlated,RCP-06
+Lowri Parry,lowri.parry,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-11-25,Correlated,OK
+Lowri Parry,lowri.parry,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-05-05,Correlated,OK
+Lowri Parry,lowri.parry,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-10-12,Correlated,OK
+Gwen Jenkins,gwen.jenkins,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-04-19,Correlated,OK
+Gwen Jenkins,gwen.jenkins,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-09-26,Correlated,OK
+Gwen Jenkins,gwen.jenkins,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-03-06,Correlated,OK
+Morgan Price,morgan.price,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-08-13,Correlated,OK
+Morgan Price,morgan.price,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-02-20,Correlated,OK
+Morgan Price,morgan.price,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-07-27,Correlated,OK
+Alun Williams,alun.williams,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-01-07,Correlated,OK
+Alun Williams,alun.williams,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-06-14,Correlated,OK
+Alun Williams,alun.williams,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-11-21,Correlated,OK
+Eiry Meredith,eiry.meredith,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-05-01,Correlated,OK
+Eiry Meredith,eiry.meredith,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-10-08,Correlated,OK
+Eiry Meredith,eiry.meredith,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-04-15,Correlated,OK
+Hywel Lloyd,hywel.lloyd,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-09-22,Correlated,OK
+Hywel Lloyd,hywel.lloyd,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-03-02,Correlated,OK
+Hywel Lloyd,hywel.lloyd,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-08-09,Correlated,OK
+Mali Morgan,mali.morgan,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-02-16,Correlated,OK
+Mali Morgan,mali.morgan,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-07-23,Correlated,OK
+Mali Morgan,mali.morgan,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-01-03,Correlated,OK
+Trystan Thomas,trystan.thomas,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-06-10,Correlated,OK
+Trystan Thomas,trystan.thomas,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-11-17,Correlated,OK
+Trystan Thomas,trystan.thomas,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-05-24,Correlated,OK
+Enfys Vaughan,enfys.vaughan,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-10-04,Correlated,OK
+Enfys Vaughan,enfys.vaughan,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-04-11,Correlated,OK
+Enfys Vaughan,enfys.vaughan,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-09-18,Correlated,OK
+Carys James,carys.james,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-03-25,Correlated,OK
+Carys James,carys.james,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-08-05,Correlated,OK
+Carys James,carys.james,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-02-12,Correlated,OK
+Rhys Havard,rhys.havard,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-07-19,Correlated,OK
+Rhys Havard,rhys.havard,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-01-26,Correlated,OK
+Rhys Havard,rhys.havard,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-06-06,Correlated,OK
+Ffion Lewis,ffion.lewis,Taff Valley HR Portal,Manager Self-Service,Active,TVM01,TVM01,User,2026-11-13,Correlated,OK
+Ffion Lewis,ffion.lewis,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-05-20,Correlated,OK
+Ffion Lewis,ffion.lewis,Taff Valley Treasury,Viewer,Active,TVM01,TVM01,User,2026-10-27,Correlated,OK
+Owain Watkins,owain.watkins,Taff Valley Finance Ledger,Period Close,Active,TVM01,TVM01,User,2026-04-07,Correlated,OK
+Owain Watkins,owain.watkins,Taff Valley Treasury,Viewer,Active,TVM02,TVM02,User,2026-09-14,Correlated,OK
+Owain Watkins,owain.watkins,Taff Valley HR Portal,Manager Self-Service,Active,TVM03,TVM03,User,2026-03-21,Correlated,OK
+Seren Griffiths,seren.griffiths,Taff Valley Treasury,Viewer,Active,TVM04,TVM04,User,2026-08-01,Correlated,OK
+Seren Griffiths,seren.griffiths,Taff Valley HR Portal,Manager Self-Service,Active,TVM05,TVM05,User,2026-02-08,Correlated,OK
+Seren Griffiths,seren.griffiths,Taff Valley Finance Ledger,Period Close,Active,TVM02,TVM02,User,2026-07-15,Correlated,OK
+Gethin Phillips,gethin.phillips,Taff Valley HR Portal,Manager Self-Service,Active,TVM06,TVM06,User,2026-01-22,Correlated,RCP-02
+Gethin Phillips,gethin.phillips,Taff Valley Finance Ledger,Period Close,Active,TVM04,TVM04,User,2026-06-02,Correlated,OK
+Gethin Phillips,gethin.phillips,Taff Valley Treasury,Viewer,Active,TVM05,TVM05,User,2026-11-09,Correlated,OK
+Elin Davies,elin.davies,Taff Valley Finance Ledger,Period Close,Active,TVM02,TVM02,User,2026-05-16,Correlated,OK
+Elin Davies,elin.davies,Taff Valley Treasury,Viewer,Active,TVM03,TVM03,User,2026-10-23,Correlated,OK
+Elin Davies,elin.davies,Taff Valley HR Portal,Manager Self-Service,Active,,,User,2026-04-03,Correlated,RCP-01
+Iwan Bevan,iwan.bevan,Taff Valley Treasury,Viewer,Active,TVM05,TVM05,User,2026-09-10,Correlated,OK
+Iwan Bevan,iwan.bevan,Taff Valley HR Portal,Manager Self-Service,Active,TVM02,TVM02,User,2026-03-17,Correlated,OK
+Iwan Bevan,iwan.bevan,Taff Valley Finance Ledger,Period Close,Active,TVM03,TVM03,User,2026-08-24,Correlated,OK
+Nia Bowen,nia.bowen,Taff Valley HR Portal,Manager Self-Service,Active,TVM04,TVM04,User,2026-02-04,Correlated,OK
+Nia Bowen,nia.bowen,Taff Valley Finance Ledger,Period Close,Active,TVM05,TVM05,User,2026-07-11,Correlated,OK
+Nia Bowen,nia.bowen,Taff Valley Treasury,Viewer,Active,TVM02,TVM02,User,2026-01-18,Correlated,OK
+Dylan Owen,dylan.owen,Taff Valley Finance Ledger,Period Close,Active,TVM03,TVM03,User,2026-06-25,Correlated,OK
+Dylan Owen,dylan.owen,Taff Valley Treasury,Viewer,Active,TVM04,TVM04,User,2026-11-05,Correlated,OK
+Dylan Owen,dylan.owen,Taff Valley HR Portal,Manager Self-Service,Active,TVM05,TVM05,User,2026-05-12,Correlated,OK
+Unknown (orphan.acct1),orphan.acct1,Taff Valley Treasury,Viewer,Active,TVM02,TVM02,User,2026-10-19,Uncorrelated,RCP-03
+Megan Price,megan.price,Taff Valley HR Portal,Manager Self-Service,Active,TVM03,TVM03,User,2026-04-26,Correlated,OK
+Megan Price,megan.price,Taff Valley Finance Ledger,Period Close,Active,TVM04,TVM04,User,2026-09-06,Correlated,OK
+Tomos Williams,tomos.williams,Taff Valley HR Portal,Manager Self-Service,Active,TVM05,TVM05,User,2026-03-13,Correlated,OK
+Tomos Williams,tomos.williams,Taff Valley Finance Ledger,Period Close,Active,TVM02,TVM02,User,2026-08-20,Correlated,OK
+Tomos Williams,tomos.williams,Taff Valley Treasury,Viewer,Active,TVM03,TVM03,User,2026-02-27,Correlated,OK
+Bethan Meredith,bethan.meredith,Taff Valley Finance Ledger,Period Close,Active,TVM04,TVM04,User,2026-07-07,Correlated,OK
+Bethan Meredith,bethan.meredith,Taff Valley Treasury,Viewer,Active,,,User,2026-01-14,Correlated,RCP-01
+Bethan Meredith,bethan.meredith,Taff Valley HR Portal,Manager Self-Service,Active,TVM02,TVM02,User,2026-06-21,Correlated,OK
+Huw Lloyd,huw.lloyd,Taff Valley Treasury,Viewer,Active,TVM03,TVM03,User,2026-11-01,Correlated,OK
+Service account svc.treasury.batch,svc.treasury.batch,Taff Valley Treasury,Batch Runner,Active,TVM04,TVM04,Service,2026-05-08,Correlated,RCP-05
+Huw Lloyd,huw.lloyd,Taff Valley Finance Ledger,Period Close,Active,TVM05,TVM05,User,2026-10-15,Correlated,OK
+Lowri Morgan,lowri.morgan,Taff Valley HR Portal,Manager Self-Service,Active,TVM02,TVM02,User,2026-04-22,Correlated,OK
+Lowri Morgan,lowri.morgan,Taff Valley Finance Ledger,Period Close,Active,TVM03,TVM03,User,2026-09-02,Correlated,OK
+Lowri Morgan,lowri.morgan,Taff Valley Treasury,Viewer,Active,TVM04,TVM04,User,2026-03-09,Correlated,OK
+Gareth Thomas,gareth.thomas,Taff Valley Finance Ledger,Period Close,Active,TVM05,TVM05,User,2026-08-16,Correlated,OK
+Gareth Thomas,gareth.thomas,Taff Valley Treasury,Viewer,Active,TVM02,TVM02,User,2026-02-23,Correlated,OK
+Gareth Thomas,gareth.thomas,Taff Valley HR Portal,Manager Self-Service,Active,TVM03,TVM03,User,2026-07-03,Correlated,OK
+Angharad Vaughan,angharad.vaughan,Taff Valley Treasury,Viewer,Active,TVM04,TVM04,User,2026-01-10,Correlated,OK
+Angharad Vaughan,angharad.vaughan,Taff Valley HR Portal,Manager Self-Service,Active,TVM05,TVM05,User,2026-06-17,Correlated,OK
+Angharad Vaughan,angharad.vaughan,Taff Valley Finance Ledger,Period Close,Active,TVM02,TVM02,User,2026-11-24,Correlated,OK
+Rhian James,rhian.james,Taff Valley HR Portal,Manager Self-Service,Active,TVM03,TVM03,User,2026-05-04,Correlated,OK
+Rhian James,rhian.james,Taff Valley Finance Ledger,Period Close,Active,TVM06,TVM06,User,2026-10-11,Correlated,RCP-02
+Unknown (orphan.acct2),orphan.acct2,Taff Valley Treasury,Viewer,Active,TVM05,TVM05,User,2026-04-18,Uncorrelated,RCP-03
+Steffan Havard,steffan.havard,Taff Valley Finance Ledger,Period Close,Active,,,User,2026-09-25,Correlated,RCP-01
+Steffan Havard,steffan.havard,Taff Valley Treasury,Viewer,Active,TVM03,TVM03,User,2026-03-05,Correlated,OK
+Steffan Havard,steffan.havard,Taff Valley HR Portal,Manager Self-Service,Active,TVM04,TVM04,User,2026-08-12,Correlated,OK
+Eleri Lewis,eleri.lewis,Taff Valley Treasury,Viewer,Active,TVM05,TVM05,User,2026-02-19,Correlated,OK
+Eleri Lewis,eleri.lewis,Taff Valley HR Portal,Manager Self-Service,Active,TVM02,TVM02,User,2026-07-26,Correlated,OK
+Eleri Lewis,eleri.lewis,Taff Valley Finance Ledger,Period Close,Active,TVM03,TVM03,User,2026-01-06,Correlated,OK
+Aled Watkins,aled.watkins,Taff Valley HR Portal,Manager Self-Service,Active,TVM04,TVM04,User,2026-06-13,Correlated,OK
+Aled Watkins,aled.watkins,Taff Valley Finance Ledger,Period Close,Active,TVM05,TVM05,User,2026-11-20,Correlated,OK
+Aled Watkins,aled.watkins,Taff Valley Treasury,Viewer,Active,TVM02,TVM02,User,2026-05-27,Correlated,OK
+Cerys Griffiths,cerys.griffiths,Taff Valley Finance Ledger,Period Close,Inactive,TVM03,TVM03,User,2026-10-07,Correlated,RCP-06
+Cerys Griffiths,cerys.griffiths,Taff Valley Treasury,Viewer,Inactive,TVM04,TVM04,User,2026-04-14,Correlated,RCP-06
+Cerys Griffiths,cerys.griffiths,Taff Valley HR Portal,Manager Self-Service,Inactive,TVM05,TVM05,User,2026-09-21,Correlated,RCP-06
+Sioned Phillips,sioned.phillips,Taff Valley Treasury,Viewer,Active,TVM02,TVM02,User,2026-03-01,Correlated,OK
+Sioned Phillips,sioned.phillips,Taff Valley HR Portal,Manager Self-Service,Active,TVM03,TVM03,User,2026-08-08,Correlated,OK
+Sioned Phillips,sioned.phillips,Taff Valley Finance Ledger,Period Close,Active,TVM04,TVM04,User,2026-02-15,Correlated,OK
+Shared account shared.payroll.inbox,shared.payroll.inbox,Taff Valley HR Portal,Payroll Inbox Access,Active,TVM05,TVM05,Shared,2026-07-22,Correlated,RCP-05
+Ieuan Davies,ieuan.davies,Taff Valley Finance Ledger,Period Close,Active,TVM02,TVM02,User,2026-01-02,Correlated,OK
+Ieuan Davies,ieuan.davies,Taff Valley Treasury,Viewer,Active,,,User,2026-06-09,Correlated,RCP-01
+Catrin Bevan,catrin.bevan,Taff Valley Finance Ledger,Period Close,Active,TVM04,TVM04,User,2026-11-16,Correlated,OK
+Catrin Bevan,catrin.bevan,Taff Valley Treasury,Viewer,Active,TVM05,TVM05,User,2026-05-23,Correlated,OK
+Catrin Bevan,catrin.bevan,Taff Valley HR Portal,Manager Self-Service,Active,TVM02,TVM02,User,2026-10-03,Correlated,OK
+Geraint Bowen,geraint.bowen,Taff Valley Treasury,Viewer,Active,TVM03,TVM03,User,2026-04-10,Correlated,OK
+Unknown (orphan.acct3),orphan.acct3,Taff Valley HR Portal,Manager Self-Service,Active,TVM04,TVM04,User,2026-09-17,Uncorrelated,RCP-03
+Geraint Bowen,geraint.bowen,Taff Valley Finance Ledger,Period Close,Active,TVM05,TVM05,User,2026-03-24,Correlated,OK
+Mared Owen,mared.owen,Taff Valley HR Portal,Manager Self-Service,Active,TVM02,TVM02,User,2026-08-04,Correlated,OK
+Mared Owen,mared.owen,Taff Valley Finance Ledger,Period Close,Active,TVM03,TVM03,User,2026-02-11,Correlated,OK
+Mared Owen,mared.owen,Taff Valley Treasury,Viewer,Active,TVM04,TVM04,User,2026-07-18,Correlated,OK
+Emrys Evans,emrys.evans,Taff Valley Finance Ledger,Period Close,Active,TVM05,TVM05,User,2026-01-25,Correlated,OK
+Emrys Evans,emrys.evans,Taff Valley Treasury,Viewer,Active,TVM02,TVM02,User,2026-06-05,Correlated,OK
+Emrys Evans,emrys.evans,Taff Valley HR Portal,Manager Self-Service,Active,TVM03,TVM03,User,2026-11-12,Correlated,OK
+Heledd Jones,heledd.jones,Taff Valley Treasury,Viewer,Active,TVM04,TVM04,User,2026-05-19,Correlated,OK
+Heledd Jones,heledd.jones,Taff Valley HR Portal,Manager Self-Service,Active,TVM05,TVM05,User,2026-10-26,Correlated,OK
+Heledd Jones,heledd.jones,Taff Valley Finance Ledger,Period Close,Active,TVM02,TVM02,User,2026-04-06,Correlated,OK
+Llinos Llewellyn,llinos.llewellyn,Taff Valley HR Portal,Manager Self-Service,Active,TVM03,TVM03,User,2026-09-13,Correlated,OK
+Llinos Llewellyn,llinos.llewellyn,Taff Valley Finance Ledger,Period Close,Active,,,User,2026-03-20,Correlated,RCP-01
+Llinos Llewellyn,llinos.llewellyn,Taff Valley Treasury,Viewer,Active,TVM07,TVM07,User,2026-08-27,Correlated,RCP-02
+Dewi Powell,dewi.powell,Taff Valley Finance Ledger,Period Close,Active,TVM02,TVM02,User,2026-02-07,Correlated,OK
+Dewi Powell,dewi.powell,Taff Valley Treasury,Viewer,Active,TVM03,TVM03,User,2026-07-14,Correlated,OK
+Dewi Powell,dewi.powell,Taff Valley HR Portal,Manager Self-Service,Active,TVM04,TVM04,User,2026-01-21,Correlated,OK
+Anwen Pritchard,anwen.pritchard,Taff Valley Treasury,Viewer,Active,TVM05,TVM05,User,2026-06-01,Correlated,OK
+Anwen Pritchard,anwen.pritchard,Taff Valley HR Portal,Manager Self-Service,Active,TVM02,TVM02,User,2026-11-08,Correlated,OK
+Anwen Pritchard,anwen.pritchard,Taff Valley Finance Ledger,Period Close,Active,TVM03,TVM03,User,2026-05-15,Correlated,OK
+Macsen Hughes,macsen.hughes,Taff Valley HR Portal,Manager Self-Service,Active,TVM04,TVM04,User,2026-10-22,Correlated,OK
+Macsen Hughes,macsen.hughes,Taff Valley Finance Ledger,Period Close,Active,TVM05,TVM05,User,2026-04-02,Correlated,OK
+Admin account adm.ledger.support,adm.ledger.support,Taff Valley Finance Ledger,System Administrator,Active,TVM02,TVM02,Admin,2026-09-09,Correlated,RCP-05
+,legacy.user4,Taff Valley Finance Ledger,Period Close,Active,TVM03,TVM03,User,2026-03-16,Orphan,RCP-03
+Tegwen Howells,tegwen.howells,Taff Valley Treasury,Viewer,Active,TVM04,TVM04,User,2026-08-23,Correlated,OK
+Tegwen Howells,tegwen.howells,Taff Valley HR Portal,Manager Self-Service,Active,TVM05,TVM05,User,2026-02-03,Correlated,OK
+Bryn Edwards,bryn.edwards,Taff Valley Treasury,Viewer,Active,TVM02,TVM02,User,2026-07-10,Correlated,OK
+Bryn Edwards,bryn.edwards,Taff Valley HR Portal,Manager Self-Service,Active,TVM03,TVM03,User,2026-01-17,Correlated,OK
+Bryn Edwards,bryn.edwards,Taff Valley Finance Ledger,Period Close,Active,TVM04,TVM04,User,2026-06-24,Correlated,OK
+Efa Hopkins,efa.hopkins,Taff Valley HR Portal,Manager Self-Service,Active,,,User,2026-11-04,Correlated,RCP-01
+Efa Hopkins,efa.hopkins,Taff Valley Finance Ledger,Period Close,Active,TVM02,TVM02,User,2026-05-11,Correlated,OK
+Efa Hopkins,efa.hopkins,Taff Valley Treasury,Viewer,Active,TVM03,TVM03,User,2026-10-18,Correlated,OK
+Cai Rees,cai.rees,Taff Valley Finance Ledger,Period Close,Active,TVM04,TVM04,User,2026-04-25,Correlated,OK
+Cai Rees,cai.rees,Taff Valley Treasury,Viewer,Active,TVM05,TVM05,User,2026-09-05,Correlated,OK
+Cai Rees,cai.rees,Taff Valley HR Portal,Manager Self-Service,Active,TVM02,TVM02,User,2026-03-12,Correlated,OK
+Nerys Prosser,nerys.prosser,Taff Valley Treasury,Viewer,Active,TVM03,TVM03,User,2026-08-19,Correlated,OK
+Nerys Prosser,nerys.prosser,Taff Valley HR Portal,Manager Self-Service,Active,TVM04,TVM04,User,2026-02-26,Correlated,OK
+Nerys Prosser,nerys.prosser,Taff Valley Finance Ledger,Period Close,Active,TVM05,TVM05,User,2026-07-06,Correlated,OK
+Osian Parry,osian.parry,Taff Valley HR Portal,Manager Self-Service,Active,TVM02,TVM02,User,2026-01-13,Correlated,OK
+Osian Parry,osian.parry,Taff Valley Finance Ledger,Period Close,Active,TVM03,TVM03,User,2026-06-20,Correlated,OK
+Osian Parry,osian.parry,Taff Valley Treasury,Viewer,Active,TVM04,TVM04,User,2026-11-27,Correlated,OK
+Mari Jenkins,mari.jenkins,Taff Valley Finance Ledger,Period Close,Active,TVM05,TVM05,User,2026-05-07,Correlated,OK
+Mari Jenkins,mari.jenkins,Taff Valley Treasury,Viewer,Active,TVM02,TVM02,User,2026-10-14,Correlated,OK
+Mari Jenkins,mari.jenkins,Taff Valley HR Portal,Manager Self-Service,Active,TVM03,TVM03,User,2026-04-21,Correlated,OK
+Ifan Davies,ifan.davies,Taff Valley Treasury,Viewer,Active,TVM04,TVM04,User,2026-09-01,Correlated,OK
+Ifan Davies,ifan.davies,Taff Valley HR Portal,Manager Self-Service,Active,TVM05,TVM05,User,2026-03-08,Correlated,OK
+Ifan Davies,ifan.davies,Taff Valley Finance Ledger,Period Close,Active,TVM02,TVM02,User,2026-08-15,Correlated,OK
+Lowri Bevan,lowri.bevan,Taff Valley HR Portal,Manager Self-Service,Active,TVM03,TVM03,User,2026-02-22,Correlated,OK
+Lowri Bevan,lowri.bevan,Taff Valley Finance Ledger,Period Close,Active,TVM04,TVM04,User,2026-07-02,Correlated,OK
+Lowri Bevan,lowri.bevan,Taff Valley Treasury,Viewer,Active,TVM05,TVM05,User,2026-01-09,Correlated,OK
+Gwen Bowen,gwen.bowen,Taff Valley Finance Ledger,Period Close,Active,TVM02,TVM02,User,2026-06-16,Correlated,OK
+Gwen Bowen,gwen.bowen,Taff Valley Treasury,Viewer,Active,TVM03,TVM03,User,2026-11-23,Correlated,OK
+Gwen Bowen,gwen.bowen,Taff Valley HR Portal,Manager Self-Service,Active,TVM04,TVM04,User,2026-05-03,Correlated,OK
+Morgan Owen,morgan.owen,Taff Valley Treasury,Viewer,Active,TVM05,TVM05,User,2026-10-10,Correlated,OK
+Morgan Owen,morgan.owen,Taff Valley HR Portal,Manager Self-Service,Active,TVM02,TVM02,User,2026-04-17,Correlated,OK
+Morgan Owen,morgan.owen,Taff Valley Finance Ledger,Period Close,Active,TVM03,TVM03,User,2026-09-24,Correlated,OK
+Alun Evans,alun.evans,Taff Valley HR Portal,Manager Self-Service,Active,TVM04,TVM04,User,2026-03-04,Correlated,OK
+Alun Evans,alun.evans,Taff Valley Finance Ledger,Period Close,Active,TVM05,TVM05,User,2026-08-11,Correlated,OK
+Alun Evans,alun.evans,Taff Valley Treasury,Viewer,Active,TVM02,TVM02,User,2026-02-18,Correlated,OK
+Eiry Jones,eiry.jones,Taff Valley Finance Ledger,Period Close,Active,TVM03,TVM03,User,2026-07-25,Correlated,OK
+Eiry Jones,eiry.jones,Taff Valley Treasury,Viewer,Active,TVM04,TVM04,User,2026-01-05,Correlated,OK
+Eiry Jones,eiry.jones,Taff Valley HR Portal,Manager Self-Service,Active,TVM05,TVM05,User,2026-06-12,Correlated,OK
