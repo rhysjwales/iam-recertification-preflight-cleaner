@@ -4,7 +4,7 @@ A 100% client-side, zero-upload browser demo that checks whether certification c
 
 This is a practical demo of identity and access management practice, built around a fictional quarterly manager certification at **Taff Valley Services**. All sample data is synthetic and uses `@taffvalley.example` addresses.
 
-Planned live demo: `rhysj.wales/tools/recert-preflight/`
+Live demo: [https://rhysj.wales/tools/recert-preflight/](https://rhysj.wales/tools/recert-preflight/)
 
 ## Privacy & Security Guarantees
 
