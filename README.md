@@ -1,10 +1,32 @@
 # Recertification Pre-Flight Cleaner
 
-A 100% client-side, zero-upload browser demo that checks whether certification campaign data is fit to launch, so reviewers only see items they can actually decide.
+Recertification Pre-Flight Cleaner checks the data for an access review before the review starts, so managers only receive items they can make a decision on.
+
+[**Try the live demo**](https://rhysj.wales/tools/recert-preflight/) | [Read the case study](https://rhysj.wales/tools/recert-preflight/case-study/) | [More of my work on rhysj.wales](https://rhysj.wales)
+
+![Recertification pre-flight checker showing sample data](docs/screenshot.png)
 
 This is a practical demo of identity and access management practice, built around a fictional quarterly manager certification at **Taff Valley Services**. All sample data is synthetic and uses `@taffvalley.example` addresses.
 
-Live demo: [https://rhysj.wales/tools/recert-preflight/](https://rhysj.wales/tools/recert-preflight/)
+## Why it matters
+
+An access review is hard to finish if reviewers have left, items are duplicated or leavers still have access. Fixing the data first leaves reviewers with decisions they can actually make.
+
+## What this project shows
+
+Identity governance, access certification, data validation and TypeScript.
+
+## Quick start
+
+```bash
+git clone https://github.com/rhysjwales/iam-recertification-preflight-cleaner.git
+cd iam-recertification-preflight-cleaner
+npm ci
+npm test
+npm run dev
+```
+
+The included sample data is fictional. No real people, companies or access records are used in the samples.
 
 ## Privacy & Security Guarantees
 
