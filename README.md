@@ -1,5 +1,9 @@
 # Recertification Pre-Flight Cleaner
 
+
+
+> **Flagship hub:** Try the interactive cyber defence game, Identity Drill and offline Audit Workbench in [Agent Gate (interactive IAM & AI security hub)](https://rhysj.wales/tools/agent-gate/) on [rhysj.wales](https://rhysj.wales/tools/agent-gate/).
+
 Recertification Pre-Flight Cleaner checks the data for an access review before the review starts, so managers only receive items they can make a decision on.
 
 [**Try the live demo**](https://rhysj.wales/tools/recert-preflight/) | [Read the case study](https://rhysj.wales/tools/recert-preflight/case-study/) | [More of my work on rhysj.wales](https://rhysj.wales)
